@@ -1,0 +1,434 @@
+
+/* ============================================================
+   فونت وزیرمتن (آفلاین)
+   ============================================================ */
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('/static/fonts/Vazirmatn-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('/static/fonts/Vazirmatn-Bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('/static/fonts/Vazirmatn-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ============================================================
+   تنظیمات کلی
+   ============================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    background: #f9f6f2;
+    color: #2e2a28;
+    direction: rtl;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ============================================================
+   هدر
+   ============================================================ */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #fffaf5;
+    border-bottom: 2px solid #e8d9cc;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: #3e2723;
+}
+
+.logo span {
+    color: #b07d5e;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    font-weight: 600;
+    font-size: 16px;
+    color: #3e2723;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #b07d5e;
+}
+
+/* ============================================================
+   هیرو (بخش اصلی)
+   ============================================================ */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #f9f6f2, #efe4db);
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #3e2723;
+}
+
+.hero h1 span {
+    color: #b07d5e;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #5a4a40;
+    max-width: 600px;
+    margin: 15px auto 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 14px 35px;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #b07d5e;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #8f6247;
+    transform: scale(1.03);
+}
+
+.btn-secondary {
+    background: #fff;
+    color: #3e2723;
+    border: 2px solid #b07d5e;
+}
+
+.btn-secondary:hover {
+    background: #b07d5e;
+    color: #fff;
+}
+
+/* ============================================================
+   معرفی برند
+   ============================================================ */
+.intro {
+    text-align: center;
+    padding: 50px 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.intro h2 {
+    font-size: 32px;
+    color: #3e2723;
+}
+
+.intro h2 span {
+    color: #b07d5e;
+}
+
+.intro p {
+    font-size: 18px;
+    color: #5a4a40;
+    line-height: 1.8;
+}
+
+/* ============================================================
+   ویژگی‌ها
+   ============================================================ */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    padding: 50px 30px;
+    background: #fffaf5;
+}
+
+.feature-card {
+    text-align: center;
+    padding: 25px;
+    background: #f7f0ea;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+.feature-card i {
+    font-size: 36px;
+    color: #b07d5e;
+}
+
+.feature-card h3 {
+    margin: 12px 0 8px;
+    color: #3e2723;
+}
+
+.feature-card p {
+    color: #5a4a40;
+}
+
+/* ============================================================
+   تماس
+   ============================================================ */
+.contact {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f9f6f2;
+}
+
+.contact h2 {
+    font-size: 30px;
+    color: #3e2723;
+}
+
+.contact p {
+    font-size: 18px;
+    color: #5a4a40;
+    margin: 8px 0;
+}
+
+.contact i {
+    color: #b07d5e;
+    margin-left: 8px;
+}
+
+/* ============================================================
+   فوتر
+   ============================================================ */
+.footer {
+    text-align: center;
+    padding: 30px;
+    background: #3e2723;
+    color: #fff;
+}
+
+.footer .social a {
+    color: #fff;
+    font-size: 22px;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.footer .social a:hover {
+    color: #b07d5e;
+}
+
+.footer p {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* ============================================================
+   واکنش‌گرایی (موبایل)
+   ============================================================ */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    .nav {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 80%;
+        text-align: center;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+        padding: 30px 15px;
+    }
+
+    .intro h2 {
+        font-size: 26px;
+    }
+
+    .contact h2 {
+        font-size: 24px;
+    }
+}
+/* ============================================================
+   منوی کافه
+   ============================================================ */
+.menu-section {
+    padding: 40px 20px;
+    background: #fffaf5;
+}
+
+.menu-section h2 {
+    text-align: center;
+    color: #3e2723;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.menu-item {
+    background: #f7f0ea;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid #e8d9cc;
+    transition: 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.menu-item .price {
+    color: #b07d5e;
+    font-weight: 700;
+}
+
+/* ============================================================
+   فرم رزرو
+   ============================================================ */
+.reserve-form {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fffaf5;
+    padding: 30px;
+    border-radius: 24px;
+    border: 1px solid #e8d9cc;
+}
+
+.reserve-form h2 {
+    text-align: center;
+    color: #3e2723;
+    font-size: 28px;
+}
+
+/* ============================================================
+   فروشگاه
+   ============================================================ */
+.shop-section {
+    padding: 40px 20px;
+    background: #f9f6f2;
+}
+
+.shop-section h2 {
+    text-align: center;
+    color: #3e2723;
+    font-size: 32px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.product {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    border: 1px solid #e8d9cc;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product .price {
+    display: block;
+    margin: 10px 0;
+    color: #b07d5e;
+    font-weight: 700;
+}
+
+.btn-add {
+    background: #b07d5e;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-add:hover {
+    background: #8f6247;
+}
+body {
+    background-color: red !important;
+}

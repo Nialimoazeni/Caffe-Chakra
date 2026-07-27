@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کافه چاکرا | منو و رزرو</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    
+    
+    
+    
+</head>
+<body>
+
+    <!-- ============================================================
+    هدر
+    ============================================================ -->
+    <header class="header">
+        <div class="logo">
+            ☕ <span>کافه</span> چاکرا
+        </div>
+        <nav class="nav">
+            <a href="/index.html">خانه</a>
+        
+            <a href="/">فروشگاه</a>
+            <a href="#contact">تماس</a>
+        </nav>
+    </header>
+
+    <!-- ============================================================
+    منوی کافه
+    ============================================================ -->
+    <section class="menu-section">
+        <h2>☕ منوی کافه</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h4>اسپرسو</h4>
+                <p>تلخ و غلیظ، با کرم طلایی</p>
+                <span class="price">۴۵,۰۰۰ تومان</span>
+            </div>
+            <div class="menu-item">
+                <h4>لاته</h4>
+                <p>اسپرسو با شیر بخار‌دیده</p>
+                <span class="price">۵۵,۰۰۰ تومان</span>
+            </div>
+            <div class="menu-item">
+                <h4>کاپوچینو</h4>
+                <p>اسپرسو با شیر و کف غلیظ</p>
+                <span class="price">۵۰,۰۰۰ تومان</span>
+            </div>
+            <div class="menu-item">
+                <h4>هات چاکلت</h4>
+                <p>شکلات داغ با خامه</p>
+                <span class="price">۵۰,۰۰۰ تومان</span>
+            </div>
+            <div class="menu-item">
+                <h4>دمنوش آویشن</h4>
+                <p>گرم و آرام‌بخش</p>
+                <span class="price">۳۵,۰۰۰ تومان</span>
+            </div>
+            <div class="menu-item">
+                <h4>اوچاک</h4>
+                <p>چای دودی شمال</p>
+                <span class="price">۴۰,۰۰۰ تومان</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    فرم رزرو میز
+    ============================================================ -->
+    <section class="reserve-form">
+        <h2>📅 رزرو میز</h2>
+        <form method="POST" action="/reserve">
+            <div class="form-group">
+                <label>نام و نام خانوادگی</label>
+                <input type="text" name="name" placeholder="مثلاً علی محمدی" required>
+            </div>
+            <div class="form-group">
+                <label>شماره تماس</label>
+                <input type="tel" name="phone" placeholder="۰۹۱۲۳۴۵۶۷۸۹" required>
+            </div>
+            <div class="form-group">
+                <label>تاریخ</label>
+                <input type="date" name="date" required>
+            </div>
+            <div class="form-group">
+                <label>ساعت</label>
+                <input type="time" name="time" required>
+            </div>
+            <div class="form-group">
+                <label>تعداد نفرات</label>
+                <input type="number" name="people" min="1" max="12" required>
+            </div>
+            <button type="submit" class="btn-submit">رزرو میز</button>
+        </form>
+    </section>
+
+    <!-- ============================================================
+    تماس
+    ============================================================ -->
+    <section class="contact" id="contact">
+        <h2>📞 تماس با ما</h2>
+        <p><i class="fas fa-phone"></i> ۰۹۱۲۳۴۵۶۷۸۹</p>
+        <p><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر، پلاک ۱۲۳</p>
+    </section>
+
+    <!-- ============================================================
+    فوتر
+    ============================================================ -->
+    <footer class="footer">
+        <div class="social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>© ۱۴۰۵ - کافه چاکرا</p>
+    </footer>
+
+</body>
+</html>

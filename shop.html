@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه چاکرا | محصولات قهوه</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ============================================================
+    هدر
+    ============================================================ -->
+    <header class="header">
+        <div class="logo">
+            ☕ <span>کافه</span> چاکرا
+        </div>
+        <nav class="nav">
+            <a href="/">خانه</a>
+            <a href="/cafe">کافه</a>
+            <a href="/shop">فروشگاه</a>
+            <a href="#contact">تماس</a>
+        </nav>
+    </header>
+
+    <!-- ============================================================
+    محصولات
+    ============================================================ -->
+    <section class="shop-section">
+        <h2>🛒 فروشگاه قهوه چاکرا</h2>
+        <p>بهترین دانه‌های قهوه و لوازم قهوه‌سازی</p>
+
+        <div class="product-grid">
+            <div class="product">
+                <img src="{{ url_for('static', filename='images/coffee-1.jpg') }}" alt="پودر قهوه اسپرسو">
+                <h3>پودر قهوه اسپرسو</h3>
+                <p>۲۵۰ گرمی، رست تیره</p>
+                <span class="price">۳۵۰,۰۰۰ تومان</span>
+                <button class="btn-add">افزودن به سبد خرید</button>
+            </div>
+            <div class="product">
+                <img src="{{ url_for('static', filename='images/coffee-2.jpg') }}" alt="پودر قهوه لاته">
+                <h3>پودر قهوه لاته</h3>
+                <p>۲۵۰ گرمی، رست ملایم</p>
+                <span class="price">۳۲۰,۰۰۰ تومان</span>
+                <button class="btn-add">افزودن به سبد خرید</button>
+            </div>
+            <div class="product">
+                <img src="{{ url_for('static', filename='images/cup-1.jpg') }}" alt="لیوان قهوه">
+                <h3>لیوان قهوه ۳۰۰ میلی</h3>
+                <p>جنس شیشه، طرح مینیمال</p>
+                <span class="price">۱۸۰,۰۰۰ تومان</span>
+                <button class="btn-add">افزودن به سبد خرید</button>
+            </div>
+            <div class="product">
+                <img src="{{ url_for('static', filename='images/french-press.jpg') }}" alt="فرنچ پرس">
+                <h3>فرنچ پرس</h3>
+                <p>ظرفیت ۱ لیتر، استیل</p>
+                <span class="price">۴۵۰,۰۰۰ تومان</span>
+                <button class="btn-add">افزودن به سبد خرید</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    تماس
+    ============================================================ -->
+    <section class="contact" id="contact">
+        <h2>📞 تماس با ما</h2>
+        <p><i class="fas fa-phone"></i> ۰۹۱۲۳۴۵۶۷۸۹</p>
+        <p><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر، پلاک ۱۲۳</p>
+    </section>
+
+    <!-- ============================================================
+    فوتر
+    ============================================================ -->
+    <footer class="footer">
+        <div class="social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>© ۱۴۰۵ - کافه چاکرا</p>
+    </footer>
+
+</body>
+</html>
